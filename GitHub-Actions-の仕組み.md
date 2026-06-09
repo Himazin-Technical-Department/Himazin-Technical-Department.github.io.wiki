@@ -1,5 +1,7 @@
 # GitHub Actions の仕組み
 
+[[_TOC_]]
+
 `.github/workflows/deploy.yml` に定義されたワークフローが自動的に処理を行います。
 
 ## 動作詳細

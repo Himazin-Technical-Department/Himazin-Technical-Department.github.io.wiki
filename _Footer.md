@@ -1,0 +1,1 @@
+[暇人技術部](https://himazin-technical-department.github.io) | [GitHub](https://github.com/Himazin-Technical-Department/Himazin-Technical-Department.github.io)
