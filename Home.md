@@ -14,9 +14,23 @@ Himazin Technical Department の公式ホームページ（<https://himazin-tech
 
 ## クイックスタート（初めての方）
 
+```
+Step 1: ソフトウェアをインストール  ─→  [[セットアップ手順]]
+Step 2: リポジトリをダウンロード   ─→  git clone + npm install
+Step 3: 記事を書く                 ─→  [[コンテンツの追加・編集]]
+Step 4: プレビューで確認           ─→  npm run build
+Step 5: 公開する                   ─→  git push（自動デプロイ）
+```
+
 1. [[セットアップ手順]] に従って Git と Node.js をインストール
 2. リポジトリをクローン: `git clone https://github.com/Himazin-Technical-Department/Himazin-Technical-Department.github.io.git`
 3. `cd Himazin-Technical-Department.github.io && npm install`
 4. [[コンテンツの追加・編集]] を参考に記事やプロダクトを追加
 5. `npm run build` でビルドを確認（エラーが出たら [[GitHub Actions の仕組み|エラーの読み方]] を参照）
 6. `git push` で公開（自動デプロイ）
+
+### 不明な点があれば
+
+- 用語の意味がわからない → そのまま進めてみてください。実際に操作しながら覚えていきましょう
+- エラーが出て進めない → エラーメッセージをコピーして部の Slack/Discord で質問してください
+- それでもわからない → **遠慮なく部のメンバーに聞いてください！**
